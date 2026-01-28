@@ -1,8 +1,4 @@
-# Professor Alex Morgan
 
-<p align="center">
-  <img src="images/alex-morgan.jpg" width="250">
-</p>
 
 # Professor Alex Morgan
 
