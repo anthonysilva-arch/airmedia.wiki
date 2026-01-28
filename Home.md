@@ -19,9 +19,9 @@ Professor Alex Morgan is an Associate Professor in the Department of Computer Sc
 
 ## Research Interests
 
-###- Distributed Systems  
-##- Cloud Computing  
-#- Operating Systems  
+- Distributed Systems  
+- Cloud Computing  
+- Operating Systems  
 - Fault Tolerance and Reliability  
 - Scalable Data Infrastructure  
 
