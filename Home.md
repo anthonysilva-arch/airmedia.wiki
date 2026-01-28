@@ -1,5 +1,11 @@
 # Professor Alex Morgan
 
+<p align="center">
+  <img src="images/alex-morgan.jpg" width="250">
+</p>
+
+# Professor Alex Morgan
+
 **Title:** Associate Professor of Computer Science  
 **Department:** Computer Science  
 **Institution:** Example University  
