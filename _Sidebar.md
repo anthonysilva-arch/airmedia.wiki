@@ -1,3 +1,9 @@
+# Professor Alex Morgan
+
+<p align="center">
+  <img src="images/alex-morgan.jpg" width="250">
+</p>
+
 **Born** | Michael Spencer Waterman, June 28, 1942 (age 83), Coquille, Oregon, US |
 |----------|------------------------------------------------------------------------|
 | **Alma Mater** | Oregon State University; Michigan State University (PhD) |
