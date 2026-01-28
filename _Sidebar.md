@@ -1,7 +1,8 @@
 # Professor Alex Morgan
 
 <p align="center">
-  <img src="/alex-morgan.jpg" width="250">
+  <img src="[airmedia](https://github.com/anthonysilva-arch/airmedia/tree/main)
+/alex-morgan.jpg" width="250">
 </p>
 
 **Born** | Michael Spencer Waterman, June 28, 1942 (age 83), Coquille, Oregon, US |
